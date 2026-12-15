@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com">
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
     <key>PayloadContent</key>
@@ -17,7 +17,7 @@
                     <string>2a07:a8c1::89:c5f8</string>
                 </array>
                 <key>ServerURL</key>
-                <string>https://nextdns.io</string>
+                <string>https://dns.nextdns.io/89c5f8</string>
             </dict>
             <key>OnDemandRules</key>
             <array>
@@ -28,22 +28,8 @@
                     <string>NeverConnect</string>
                     <key>Domains</key>
                     <array>
-                        <string>https://apple.com</string>
-                        <string>https://united.com</string>
-                        <string>etihadwi-fly.com</string>
-                        <string>inflight-wifi.com</string>
-                        <string>https://cathaypacific.com</string>
-                        <string>timhortonswifi.com</string>
-                        <string>https://firefox.com</string>
-                        <string>https://mist.com</string>
-                        <string>https://xfinity.com</string>
-                        <string>vvm.ee.co.uk</string>
-                        <string>https://tgvlyria.com</string>
-                        <string>guestinternet.com</string>
+                        <string>captive.apple.com</string>
                         <string>*.network-auth.com</string>
-                        <string>secure.datavalet.io</string>
-                        <string>https://cloud5.com</string>
-                        <string>https://americanexpress.com</string>
                         <string>*.globalreachtech.com</string>
                         <string>neverssl.com</string>
                     </array>
